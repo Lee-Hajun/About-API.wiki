@@ -6,7 +6,7 @@
 - Frequently used method : 어떤 용도로 많이 쓰이고 있는지
 - Inside the function : 내부 모양
 
-skel
+Index/Contents
 ------------------------------------------
 > **Action**
 
@@ -150,3 +150,28 @@ skel
 
 > **Inside the function**
 
+------------------------------------------
+## **MessageBeep**
+> **Action**
+
+* 파형 사운드를 재생합니다. 
+
+> **How to use**
+
+>> Syntax
+
+    BOOL MessageBeep(
+        [in] UINT uType
+    );
+
+>> Return value
+
+>> Parameters
+
+`[in] uType`
+
+* 재생할 사운드입니다.
+
+> **Frequently used method**
+
+> **Inside the function**
