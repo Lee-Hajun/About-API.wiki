@@ -8,6 +8,7 @@
 
 Index/Contents
 ------------------------------------------
+## **Title**
 > **Action**
 
 > **How to use**
@@ -171,6 +172,32 @@ Index/Contents
 `[in] uType`
 
 * 재생할 사운드입니다.
+
+> **Frequently used method**
+
+> **Inside the function**
+
+------------------------------------------
+## **GetSystemMetrics**
+> **Action**
+
+* 지정된 시스템 메트릭 또는 시스템 구성 설정 검색, 즉 그림을 그릴 수 있는 창(픽셀단위)을 띄운다.
+
+> **How to use**
+
+>> Syntax
+
+    int GetSystemMetrics(
+        [in] int nIndex
+    );
+
+>> Return value
+
+>> Parameters
+
+`[in] int nIndex`
+
+* 높이, 너비, 설정값 등을 인자값으로 받는다.
 
 > **Frequently used method**
 
