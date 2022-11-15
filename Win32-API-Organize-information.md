@@ -202,3 +202,21 @@ Index/Contents
 > **Frequently used method**
 
 > **Inside the function**
+
+------------------------------------------
+## **timeGetTime**
+> **Action**
+
+> **How to use**
+
+>> Syntax
+
+>> Return value
+
+>> Parameters
+
+> **Frequently used method**
+
+> **Inside the function**
+
+------------------------------------------
