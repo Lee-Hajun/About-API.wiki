@@ -207,11 +207,17 @@ Index/Contents
 ## **timeGetTime**
 > **Action**
 
+* timeGetTime 함수는 시스템 시간을 밀리초 단위로 검색합니다. 시스템 시간은 Windows가 시작된 이후 경과된 시간입니다.
+
 > **How to use**
 
 >> Syntax
 
+    DWORD timeGetTime();
+
 >> Return value
+
+* 시스템 시간을 밀리초 단위로 반환
 
 >> Parameters
 
